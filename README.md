@@ -1,0 +1,2 @@
+# Zakovat hackaton
+hackaton uchun
